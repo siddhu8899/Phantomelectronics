@@ -1,0 +1,734 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|c:\\users\\vivek\\source\\repos\\phantomelectronics\\phantomelectronics\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\admin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Folks_PhantomElectronics/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\products.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\admin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\models\\adminutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\models\\adminutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.mobile.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Folks_PhantomElectronics/True/SqlTable/dbo.Admins.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\products.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\products.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\models\\databaseutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\models\\databaseutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\models\\cartutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\models\\cartutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_VIVEK_SOURCE_REPOS_PHANTOMELECTRONICS_PHANTOMELECTRONICS_APP_DATA_FOLKS_PHANTOMELECTRONICS.MDF/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\viewswitcher.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\viewswitcher.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.mobile.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.mobile.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\viewswitcher.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\viewswitcher.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\viewswitcher.ascx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\viewswitcher.ascx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\site.mobile.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\site.mobile.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\productdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\productdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\products.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\products.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\checkout.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\checkout.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\cart.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\cart.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\adminlogin.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\adminlogin.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\phantomelectronics\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{67958E3E-90A7-4C8A-8324-63BCCAEBD4AD}|PhantomElectronics\\PhantomElectronics.csproj|solutionrelative:phantomelectronics\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Products [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Folks_PhantomElectronics/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "dbo.Products [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-16T02:38:10.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Admin.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Admin.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Admin.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Admin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T18:52:39.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\Product.cs",
+              "RelativeToolTip": "PhantomElectronics\\Models\\Product.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAQwJAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:37:43.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "PhantomElectronics\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T20:59:05.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Products.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Products.aspx.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:48:30.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\About.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\About.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\About.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T14:22:33.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Web.config",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Web.config",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Web.config",
+              "RelativeToolTip": "PhantomElectronics\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-04T21:00:56.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Admin.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Admin.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Admin.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Admin.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Admin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-15T18:52:01.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminUtility.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\AdminUtility.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Models\\AdminUtility.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\AdminUtility.cs",
+              "RelativeToolTip": "PhantomElectronics\\Models\\AdminUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:33:11.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminLogin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\AdminLogin.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\AdminLogin.aspx.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwCwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:43:00.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Master",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master",
+              "RelativeToolTip": "PhantomElectronics\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T00:42:59.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\AdminLogin.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx",
+              "RelativeToolTip": "PhantomElectronics\\AdminLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T00:46:37.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Global.asax.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Global.asax.cs",
+              "RelativeToolTip": "PhantomElectronics\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:41:33.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Site.Mobile.Master",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Mobile.Master",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master",
+              "RelativeToolTip": "PhantomElectronics\\Site.Mobile.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T02:06:59.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Master.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master.cs",
+              "RelativeToolTip": "PhantomElectronics\\Site.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T21:18:00.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "PhantomElectronics\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T19:32:20.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Default.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Default.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Default.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-04T20:59:08.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "dbo.Admins.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Folks_PhantomElectronics/True/SqlTable/dbo.Admins.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Folks_PhantomElectronics/True/SqlTable/dbo.Admins.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-11T18:37:05.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ProductDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\ProductDetails.aspx.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADgvzkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:48:09.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Web.Debug.config",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Web.Debug.config",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Web.Debug.config",
+              "RelativeToolTip": "PhantomElectronics\\Web.Debug.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-04T21:00:55.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Checkout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Checkout.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Checkout.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvx0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:47:44.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Cart.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Cart.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:47:25.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Products.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Products.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Products.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T00:48:28.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Master.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Master.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\Site.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T02:06:36.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Default.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T20:59:11.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CartUtility.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\CartUtility.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Models\\CartUtility.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\CartUtility.cs",
+              "RelativeToolTip": "PhantomElectronics\\Models\\CartUtility.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAQwHIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:38:42.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DatabaseUtility.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\DatabaseUtility.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Models\\DatabaseUtility.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\DatabaseUtility.cs",
+              "RelativeToolTip": "PhantomElectronics\\Models\\DatabaseUtility.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T14:22:28.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "dbo.Products.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_VIVEK_SOURCE_REPOS_PHANTOMELECTRONICS_PHANTOMELECTRONICS_APP_DATA_FOLKS_PHANTOMELECTRONICS.MDF/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_VIVEK_SOURCE_REPOS_PHANTOMELECTRONICS_PHANTOMELECTRONICS_APP_DATA_FOLKS_PHANTOMELECTRONICS.MDF/True/SqlTable/dbo.Products.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-10T19:09:00.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ViewSwitcher.ascx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ViewSwitcher.ascx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx",
+              "RelativeToolTip": "PhantomElectronics\\ViewSwitcher.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-04-06T01:58:44.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Site.Mobile.Master.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Mobile.Master.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master.cs",
+              "RelativeToolTip": "PhantomElectronics\\Site.Mobile.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:10:26.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ViewSwitcher.ascx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ViewSwitcher.ascx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx.cs",
+              "RelativeToolTip": "PhantomElectronics\\ViewSwitcher.ascx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:09:24.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ViewSwitcher.ascx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ViewSwitcher.ascx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ViewSwitcher.ascx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\ViewSwitcher.ascx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:13:36.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Site.Mobile.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Site.Mobile.Master.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Site.Mobile.Master.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\Site.Mobile.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:19:04.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ProductDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\ProductDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:09:21.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\ProductDetails.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\ProductDetails.aspx",
+              "RelativeToolTip": "PhantomElectronics\\ProductDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T00:48:11.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Products.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Products.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Products.aspx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\Products.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T16:42:42.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Checkout.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Checkout.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Checkout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T01:57:26.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Checkout.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Checkout.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Checkout.aspx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\Checkout.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T16:13:46.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Cart.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Cart.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\Cart.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:46:39.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Contact.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Contact.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Contact.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T01:57:36.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Contact.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Contact.aspx.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Contact.aspx.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Contact.aspx.cs",
+              "RelativeToolTip": "PhantomElectronics\\Contact.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T00:47:57.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Cart.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Cart.aspx",
+              "RelativeToolTip": "PhantomElectronics\\Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T01:57:16.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminLogin.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\AdminLogin.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\AdminLogin.aspx.designer.cs",
+              "RelativeToolTip": "PhantomElectronics\\AdminLogin.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:37:12.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "PhantomElectronics\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\Models\\CartItem.cs",
+              "RelativeToolTip": "PhantomElectronics\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T14:22:26.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\About.aspx",
+              "RelativeDocumentMoniker": "PhantomElectronics\\About.aspx",
+              "ToolTip": "C:\\Users\\vivek\\source\\repos\\PhantomElectronics\\PhantomElectronics\\About.aspx",
+              "RelativeToolTip": "PhantomElectronics\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-06T02:30:13.164Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

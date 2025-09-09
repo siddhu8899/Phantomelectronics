@@ -1,0 +1,5 @@
+﻿CREATE TABLE AdminCredentials (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Username NVARCHAR(100) NOT NULL UNIQUE,
+    Password NVARCHAR(100) NOT NULL
+);
